@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Eaat.Contracts/Eaat.Contracts.csproj" />
+  <Project Path="Eaat.CourierService/Eaat.CourierService.csproj" />
+  <Project Path="Eaat.OrderService/Eaat.OrderService.csproj" />
+  <Project Path="Eaat.RestaurantService/Eaat.RestaurantService.csproj" />
+</Solution>
